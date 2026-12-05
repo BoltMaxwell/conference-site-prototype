@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration · Psychoanalysis Conference</title>
+<meta name="description" content="Psychoanalysis Conference: a two-day conference on psychoanalysis. Prototype with sample text.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto">Prototype. Names, dates and links are sample text.</div>
+<header class="top">
+  <div class="top-row wrap">
+    <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="assets/shapes.svg#psyche"/></svg><span>Psychoanalysis Conference</span></a>
+    <a class="btn btn-cta" href="cfp.html#submit">Submit an abstract</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="cfp.html">Call for Papers</a></li><li><a href="programme.html">Programme</a></li><li><a href="keynotes.html">Keynotes</a></li><li><a href="registration.html" aria-current="page">Registration</a></li><li><a href="venue.html">Venue & Travel</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="page-head wrap"><span class="tile tile-sm t-red" aria-hidden="true"><svg><use href="assets/shapes.svg#laurel"/></svg></span><h1>Registration</h1></div>
+<div class="wrap page-body">
+  <p class="lede">Registration is free, for speakers and audience alike. Please register so we can plan rooms and refreshments.</p>
+  <div class="panel">
+    <h3>Register</h3>
+    <p>Opens 15 March 2027 with the programme. Closes 30 April 2027, or earlier if the rooms fill.</p>
+    <a class="btn btn-cta" href="#" aria-disabled="true">Registration form (opens in March)</a>
+    <p class="mute" style="margin:14px 0 0">Open question for Claire: a short form or an email? The button links to whichever she picks.</p>
+  </div>
+
+  <h2>What's included</h2>
+  <ul class="plain">
+    <li>All panels and keynotes on both days</li>
+    <li>Coffee and tea in the breaks</li>
+    <li>Lunch both days (placeholder, if the budget allows)</li>
+  </ul>
+
+  <h2>Can't make it after all?</h2>
+  <p>Let us know at <a href="mailto:contact@example.org">contact@example.org</a> so someone on the waiting list can take your place.</p>
+
+  <div class="maybe">
+    <span class="tag">Maybe</span>
+    <h3>Attending online</h3>
+    <p>Choose "online" on the form to receive a link to the streamed keynotes, and to the panels if they are streamed too.</p>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Psychoanalysis Conference</p>
+      <p>13–14 May 2027 · Host university, City</p>
+      <p><a href="mailto:contact@example.org">contact@example.org</a></p>
+    </div>
+    <form class="signup" data-proto>
+      <label for="email-registration">Announcements by email: CFP, registration, programme.</label>
+      <div class="signup-row"><input id="email-registration" type="email" placeholder="you@example.org" required><button class="btn" type="submit">Sign up</button></div>
+      <p class="signup-msg" role="status"></p>
+    </form>
+    <ul class="social" aria-label="Social media">
+      <li><a href="#">Bluesky</a></li><li><a href="#">Instagram</a></li><li><a href="#">Mastodon</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("form[data-proto]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".signup-msg").textContent="Prototype: sign-ups aren't connected yet."}));
+</script>
+</body>
+</html>

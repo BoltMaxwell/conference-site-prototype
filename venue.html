@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venue &amp; Travel · Psychoanalysis Conference</title>
+<meta name="description" content="Psychoanalysis Conference: a two-day conference on psychoanalysis. Prototype with sample text.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto">Prototype. Names, dates and links are sample text.</div>
+<header class="top">
+  <div class="top-row wrap">
+    <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="assets/shapes.svg#psyche"/></svg><span>Psychoanalysis Conference</span></a>
+    <a class="btn btn-cta" href="cfp.html#submit">Submit an abstract</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="cfp.html">Call for Papers</a></li><li><a href="programme.html">Programme</a></li><li><a href="keynotes.html">Keynotes</a></li><li><a href="registration.html">Registration</a></li><li><a href="venue.html" aria-current="page">Venue & Travel</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="page-head wrap"><span class="tile tile-sm t-blue" aria-hidden="true"><svg><use href="assets/shapes.svg#temple"/></svg></span><h1>Venue &amp; Travel</h1></div>
+<div class="wrap page-body">
+  <div class="two">
+    <div>
+      <h2>The venue</h2>
+      <p><b>Building name</b><br>Street address<br>City, postcode</p>
+      <p>Placeholder: one sentence on the building, and which entrance to use. Panels are in Room A on the first floor; keynotes in the Main hall on the ground floor.</p>
+      <p><a href="#">Open in a map app</a></p>
+    </div>
+    <div class="map" role="img" aria-label="Map placeholder">Map of the venue goes here</div>
+  </div>
+
+  <h2>Getting there</h2>
+  <dl class="list">
+    <dt>By train</dt><dd>Nearest station and the walk from it, in minutes.</dd>
+    <dt>By air</dt><dd>Nearest airport and the quickest connection into the city.</dd>
+    <dt>By bus or tram</dt><dd>Lines and the stop to get off at.</dd>
+    <dt>By car</dt><dd>Parking on site or nearby, with prices; accessible parking.</dd>
+    <dt>By bike</dt><dd>Where to lock a bike.</dd>
+  </dl>
+  <p class="mute" style="margin-top:20px">Accommodation and food guides were left out on the worksheet. Speakers can be pointed to the city's tourism site instead.</p>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Psychoanalysis Conference</p>
+      <p>13–14 May 2027 · Host university, City</p>
+      <p><a href="mailto:contact@example.org">contact@example.org</a></p>
+    </div>
+    <form class="signup" data-proto>
+      <label for="email-venue">Announcements by email: CFP, registration, programme.</label>
+      <div class="signup-row"><input id="email-venue" type="email" placeholder="you@example.org" required><button class="btn" type="submit">Sign up</button></div>
+      <p class="signup-msg" role="status"></p>
+    </form>
+    <ul class="social" aria-label="Social media">
+      <li><a href="#">Bluesky</a></li><li><a href="#">Instagram</a></li><li><a href="#">Mastodon</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("form[data-proto]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".signup-msg").textContent="Prototype: sign-ups aren't connected yet."}));
+</script>
+</body>
+</html>

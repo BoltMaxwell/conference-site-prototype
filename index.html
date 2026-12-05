@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psychoanalysis Conference</title>
+<meta name="description" content="Psychoanalysis Conference: a two-day conference on psychoanalysis. Prototype with sample text.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto">Prototype. Names, dates and links are sample text.</div>
+<header class="top">
+  <div class="top-row wrap">
+    <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="assets/shapes.svg#psyche"/></svg><span>Psychoanalysis Conference</span></a>
+    <a class="btn btn-cta" href="cfp.html#submit">Submit an abstract</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul class="nav"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="cfp.html">Call for Papers</a></li><li><a href="programme.html">Programme</a></li><li><a href="keynotes.html">Keynotes</a></li><li><a href="registration.html">Registration</a></li><li><a href="venue.html">Venue & Travel</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div class="hero-title">
+      <h1 id="hero-title">Psychoanalysis Conference</h1>
+      <p>A two-day conference on psychoanalysis, culture and theory.</p>
+    </div>
+    <span class="tile t-red" aria-hidden="true"><svg><use href="assets/shapes.svg#psyche"/></svg></span>
+    <span class="tile t-blue" aria-hidden="true"><svg><use href="assets/shapes.svg#mask"/></svg></span>
+    <span class="tile t-ink" aria-hidden="true"><svg><use href="assets/shapes.svg#meander"/></svg></span>
+    <span class="tile t-blue" aria-hidden="true"><svg><use href="assets/shapes.svg#column"/></svg></span>
+    <span class="tile t-yellow" aria-hidden="true"><svg><use href="assets/shapes.svg#laurel"/></svg></span>
+    <span class="tile t-red" aria-hidden="true"><svg><use href="assets/shapes.svg#temple"/></svg></span>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>When</b><span>13–14 May 2027</span></div>
+    <div class="fact"><b>Where</b><span>Host university, City</span></div>
+    <div class="fact"><b>Abstracts due</b><span>15 Jan 2027</span></div>
+    <a class="btn btn-cta" href="cfp.html">Read the call for papers</a>
+  </div>
+</section>
+
+<section class="section wrap two">
+  <div>
+    <h2>Two days on the unconscious, now</h2>
+    <p class="lede">A paragraph in Claire's words: what the conference is about, who it is for, and why this year. Two or three sentences is enough for the home page; the call for papers carries the detail.</p>
+    <p class="mute">Placeholder text. Registration is free and opens with the programme.</p>
+  </div>
+  <div>
+    <h2>Key dates</h2>
+    <ul class="dates">
+      <li><time datetime="2026-12-15">15 Dec 2026</time><span>Call for papers opens</span></li>
+      <li class="next"><time datetime="2027-01-15">15 Jan 2027</time><span>Abstracts due, 23:59 UK time</span></li>
+      <li><time datetime="2027-02-15">15 Feb 2027</time><span>Decisions sent</span></li>
+      <li><time datetime="2027-03-15">15 Mar 2027</time><span>Programme published, registration opens</span></li>
+      <li><time datetime="2027-05-13">13–14 May 2027</time><span>Conference</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Keynote speakers</h2>
+  <div class="cards">
+    <article class="card"><span class="tile t-blue" aria-hidden="true"><svg><use href="assets/shapes.svg#mask"/></svg></span><p class="who">Speaker name</p><p class="inst">Institution</p><p class="talk">Talk title to come</p></article>
+    <article class="card"><span class="tile t-red" aria-hidden="true"><svg><use href="assets/shapes.svg#lyre"/></svg></span><p class="who">Speaker name</p><p class="inst">Institution</p><p class="talk">Talk title to come</p></article>
+    <article class="card"><span class="tile t-yellow" aria-hidden="true"><svg><use href="assets/shapes.svg#rosette"/></svg></span><p class="who">Speaker name</p><p class="inst">Institution</p><p class="talk">Talk title to come</p></article>
+  </div>
+  <p style="margin-top:20px"><a href="keynotes.html">About the keynotes</a></p>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Psychoanalysis Conference</p>
+      <p>13–14 May 2027 · Host university, City</p>
+      <p><a href="mailto:contact@example.org">contact@example.org</a></p>
+    </div>
+    <form class="signup" data-proto>
+      <label for="email-index">Announcements by email: CFP, registration, programme.</label>
+      <div class="signup-row"><input id="email-index" type="email" placeholder="you@example.org" required><button class="btn" type="submit">Sign up</button></div>
+      <p class="signup-msg" role="status"></p>
+    </form>
+    <ul class="social" aria-label="Social media">
+      <li><a href="#">Bluesky</a></li><li><a href="#">Instagram</a></li><li><a href="#">Mastodon</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("form[data-proto]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".signup-msg").textContent="Prototype: sign-ups aren't connected yet."}));
+</script>
+</body>
+</html>

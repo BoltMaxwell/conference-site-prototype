@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Psychoanalysis Conference</title>
+<meta name="description" content="Psychoanalysis Conference: a two-day conference on psychoanalysis. Prototype with sample text.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto">Prototype. Names, dates and links are sample text.</div>
+<header class="top">
+  <div class="top-row wrap">
+    <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="assets/shapes.svg#psyche"/></svg><span>Psychoanalysis Conference</span></a>
+    <a class="btn btn-cta" href="cfp.html#submit">Submit an abstract</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="cfp.html">Call for Papers</a></li><li><a href="programme.html">Programme</a></li><li><a href="keynotes.html">Keynotes</a></li><li><a href="registration.html">Registration</a></li><li><a href="venue.html">Venue & Travel</a></li><li><a href="accessibility.html">Accessibility</a></li><li><a href="about.html" aria-current="page">About</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="page-head wrap"><span class="tile tile-sm t-red" aria-hidden="true"><svg><use href="assets/shapes.svg#amphora"/></svg></span><h1>About</h1></div>
+<div class="wrap page-body">
+  <div class="two">
+    <div>
+      <h2>The conference</h2>
+      <p>Placeholder: a paragraph on why the conference exists, its history if it has one, and its host department or society.</p>
+      <p>Hosted by Department name, University name.</p>
+    </div>
+    <div>
+      <h2>Organizers</h2>
+      <ul class="plain">
+        <li><b>Organizer name</b>, role, institution</li>
+        <li><b>Organizer name</b>, role, institution</li>
+        <li><b>Organizer name</b>, role, institution</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Contact</h2>
+  <dl class="list">
+    <dt>General</dt><dd><a href="mailto:contact@example.org">contact@example.org</a></dd>
+    <dt>Abstracts</dt><dd><a href="mailto:cfp@example.org">cfp@example.org</a></dd>
+    <dt>Access needs</dt><dd><a href="mailto:access@example.org">access@example.org</a></dd>
+  </dl>
+  <p class="mute" style="margin-top:20px">All three can forward to one inbox (see note 001, section 2).</p>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Psychoanalysis Conference</p>
+      <p>13–14 May 2027 · Host university, City</p>
+      <p><a href="mailto:contact@example.org">contact@example.org</a></p>
+    </div>
+    <form class="signup" data-proto>
+      <label for="email-about">Announcements by email: CFP, registration, programme.</label>
+      <div class="signup-row"><input id="email-about" type="email" placeholder="you@example.org" required><button class="btn" type="submit">Sign up</button></div>
+      <p class="signup-msg" role="status"></p>
+    </form>
+    <ul class="social" aria-label="Social media">
+      <li><a href="#">Bluesky</a></li><li><a href="#">Instagram</a></li><li><a href="#">Mastodon</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("form[data-proto]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".signup-msg").textContent="Prototype: sign-ups aren't connected yet."}));
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility · Psychoanalysis Conference</title>
+<meta name="description" content="Psychoanalysis Conference: a two-day conference on psychoanalysis. Prototype with sample text.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto">Prototype. Names, dates and links are sample text.</div>
+<header class="top">
+  <div class="top-row wrap">
+    <a class="brand" href="index.html"><svg class="mark" aria-hidden="true"><use href="assets/shapes.svg#psyche"/></svg><span>Psychoanalysis Conference</span></a>
+    <a class="btn btn-cta" href="cfp.html#submit">Submit an abstract</a>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="cfp.html">Call for Papers</a></li><li><a href="programme.html">Programme</a></li><li><a href="keynotes.html">Keynotes</a></li><li><a href="registration.html">Registration</a></li><li><a href="venue.html">Venue & Travel</a></li><li><a href="accessibility.html" aria-current="page">Accessibility</a></li><li><a href="about.html">About</a></li></ul></nav>
+</header>
+<main id="main">
+<div class="page-head wrap"><span class="tile tile-sm t-yellow" aria-hidden="true"><svg><use href="assets/shapes.svg#rosette"/></svg></span><h1>Accessibility</h1></div>
+<div class="wrap page-body">
+  <p class="lede">We want everyone to be able to take part. This page says what the venue offers, so you can plan before you register. If you need something that isn't listed, write to us.</p>
+
+  <h2>At the venue</h2>
+  <dl class="list">
+    <dt>Step-free access</dt><dd>Main entrance on the street side; lift to the first floor. (Confirm with the venue.)</dd>
+    <dt>Toilets</dt><dd>Accessible and gender-neutral toilets on the ground floor.</dd>
+    <dt>Seating</dt><dd>Reserved seats near the front, and space for wheelchairs in every room.</dd>
+    <dt>Hearing</dt><dd>Hearing loop in the Main hall. Speakers use microphones.</dd>
+    <dt>Slides and handouts</dt><dd>Speakers are asked for large-print copies on request.</dd>
+  </dl>
+
+  <h2>Ask us</h2>
+  <div class="panel">
+    <p>Write to <a href="mailto:access@example.org">access@example.org</a> or name a need when you register. Requests stay between you and the organizers.</p>
+    <p class="mute" style="margin:0">Checklist for filling this page in: Newcastle University's events accessibility checklist (linked in note 001).</p>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Psychoanalysis Conference</p>
+      <p>13–14 May 2027 · Host university, City</p>
+      <p><a href="mailto:contact@example.org">contact@example.org</a></p>
+    </div>
+    <form class="signup" data-proto>
+      <label for="email-accessibility">Announcements by email: CFP, registration, programme.</label>
+      <div class="signup-row"><input id="email-accessibility" type="email" placeholder="you@example.org" required><button class="btn" type="submit">Sign up</button></div>
+      <p class="signup-msg" role="status"></p>
+    </form>
+    <ul class="social" aria-label="Social media">
+      <li><a href="#">Bluesky</a></li><li><a href="#">Instagram</a></li><li><a href="#">Mastodon</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("form[data-proto]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();f.querySelector(".signup-msg").textContent="Prototype: sign-ups aren't connected yet."}));
+</script>
+</body>
+</html>

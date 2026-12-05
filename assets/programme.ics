@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Psychoanalysis Conference//Prototype//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:s1-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270513T093000
+DTEND;TZID=Europe/London:20270513T100000
+SUMMARY:Welcome and registration (Psychoanalysis Conference)
+LOCATION:Foyer
+END:VEVENT
+BEGIN:VEVENT
+UID:s2-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270513T100000
+DTEND;TZID=Europe/London:20270513T110000
+SUMMARY:Keynote I (Psychoanalysis Conference)
+LOCATION:Main hall
+END:VEVENT
+BEGIN:VEVENT
+UID:s3-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270513T113000
+DTEND;TZID=Europe/London:20270513T130000
+SUMMARY:Panel 1: Dreams and the archive (Psychoanalysis Conference)
+LOCATION:Room A
+END:VEVENT
+BEGIN:VEVENT
+UID:s4-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270513T140000
+DTEND;TZID=Europe/London:20270513T153000
+SUMMARY:Panel 2: Transference in the classroom (Psychoanalysis Conference)
+LOCATION:Room A
+END:VEVENT
+BEGIN:VEVENT
+UID:s5-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270513T160000
+DTEND;TZID=Europe/London:20270513T170000
+SUMMARY:Keynote II (Psychoanalysis Conference)
+LOCATION:Main hall
+END:VEVENT
+BEGIN:VEVENT
+UID:s6-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270514T093000
+DTEND;TZID=Europe/London:20270514T110000
+SUMMARY:Panel 3: Psychoanalysis and the city (Psychoanalysis Conference)
+LOCATION:Room A
+END:VEVENT
+BEGIN:VEVENT
+UID:s7-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270514T113000
+DTEND;TZID=Europe/London:20270514T130000
+SUMMARY:Panel 4: Melancholy, mourning, media (Psychoanalysis Conference)
+LOCATION:Room A
+END:VEVENT
+BEGIN:VEVENT
+UID:s8-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270514T140000
+DTEND;TZID=Europe/London:20270514T150000
+SUMMARY:Keynote III (Psychoanalysis Conference)
+LOCATION:Main hall
+END:VEVENT
+BEGIN:VEVENT
+UID:s9-2027@psychoanalysis-conference.example
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/London:20270514T151500
+DTEND;TZID=Europe/London:20270514T160000
+SUMMARY:Closing roundtable (Psychoanalysis Conference)
+LOCATION:Main hall
+END:VEVENT
+END:VCALENDAR
