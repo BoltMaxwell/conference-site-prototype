@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening the live editor…</title>
+<style>
+  body { font: 17px/1.55 system-ui, sans-serif; color: #111214; background: #fff; margin: 0; display: grid; place-items: center; min-height: 100vh; padding: 20px; box-sizing: border-box; }
+  .card { max-width: 30em; }
+  .tile { width: 54px; height: 54px; border-radius: 8px; background: #f3c22b; margin-bottom: 18px; animation: pulse 1.2s infinite alternate; }
+  @keyframes pulse { to { opacity: .45; } }
+  h1 { font-size: 26px; margin: 0 0 8px; letter-spacing: -.02em; }
+  p { color: #5f5c56; margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="tile" aria-hidden="true"></div>
+  <h1 id="h">Opening the live editor…</h1>
+  <p id="p">This takes a few seconds.</p>
+</div>
+<script>
+// The editor runs on a lab computer and is reached through a tunnel whose address
+// changes when it restarts. The computer publishes the current address in
+// editor.json next to this page; the access key travels in the #fragment, which
+// browsers never send to this server.
+const key = new URLSearchParams(location.hash.slice(1)).get("k");
+const say = (h, p) => { document.getElementById("h").textContent = h; document.getElementById("p").textContent = p; };
+let tries = 0;
+async function go() {
+  if (!key) return say("This link is incomplete", "Please open the full link you were sent; it is longer than this one.");
+  try {
+    const info = await (await fetch("editor.json?t=" + Date.now(), { cache: "no-store" })).json();
+    const ok = await fetch(info.url + "/healthz", { cache: "no-store" }).then(r => r.ok, () => false);
+    if (ok) return location.replace(info.url + "/?key=" + encodeURIComponent(key));
+  } catch (e) {}
+  tries++;
+  if (tries === 3) say("The editor is waking up…", "Give it a minute; this page keeps trying on its own.");
+  if (tries === 40) say("The editor isn't answering", "It may be restarting or switched off. This page will keep trying; you can also let Max know.");
+  setTimeout(go, tries < 40 ? 5000 : 30000);
+}
+go();
+</script>
+</body>
+</html>
